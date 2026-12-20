@@ -116,7 +116,24 @@ See you next PO</textarea>
 var $=function(id){return document.getElementById(id);};
 var itemsEl=$('items'),cv=$('cv'),ctx=cv.getContext('2d'),logoImg=null;
 function num(n){return Math.round(n).toLocaleString('id-ID');}
-var MENU=[['Brownies',[['Fudgy Brownies (300g)',95000],['Fudgy Brownies (20x20)',200000]]],['Cookies',[['Classic Chocolate Chip Cookie',20000]]],['Salt Bread',[['Double Choco Salt Bread',22000],['Choco Cheese Salt Bread',25000],['Garlic Cheese Salt Bread',28000],['Honey Pepperoni Cheese Salt Bread',26000]]]];
+var MENU = [
+  ['Brownies', [
+    ['Fudgy Brownies (300g)', 95000],
+    ['Fudgy Brownies (20x20)', 200000]
+  ]],
+  ['Cookies', [
+    ['Classic Chocolate Chip Cookie', 20000]
+  ]],
+  ['Salt Bread', [
+    ['Double Choco Salt Bread', 22000],
+    ['Choco Cheese Salt Bread', 25000],
+    ['Garlic Cheese Salt Bread', 28000],
+    ['Honey Pepperoni Cheese Salt Bread', 26000],
+    ['Coffe Salt Bread', 21000],
+    ['Chicken Floss Salt Bread', 26000],
+    ['Saltdog', 36000]
+  ]]
+];
 var MF=[],MH='<option value="">Pick from menu… (or type below)</option>';
 MENU.forEach(function(g){MH+='<optgroup label="'+g[0]+'">';g[1].forEach(function(it){MH+='<option value="'+MF.length+'">'+it[0]+' — '+(it[1]/1000)+'k</option>';MF.push(it);});MH+='</optgroup>';});
 var MSEL='<select class="m" aria-label="Pick from menu">'+MH+'</select>';
